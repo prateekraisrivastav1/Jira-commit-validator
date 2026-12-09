@@ -1,5 +1,5 @@
 
-name: Build and publish AIST Git Validator
+name: Build and publish AIST Git 
 
 on:
   push:
